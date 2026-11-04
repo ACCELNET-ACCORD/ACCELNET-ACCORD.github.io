@@ -9709,6 +9709,44 @@ a {
   position: absolute;
   top: 0;
 }
+.cid-vA1jhQJxsl {
+  padding-top: 2rem;
+  padding-bottom: 1rem;
+  background-color: #ffffff;
+}
+.cid-vA1jhQJxsl .mbr-fallback-image.disabled {
+  display: none;
+}
+.cid-vA1jhQJxsl .mbr-fallback-image {
+  display: block;
+  background-size: cover;
+  background-position: center center;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+}
+.cid-vA1jhQJxsl ul {
+  list-style: none;
+  margin: 0;
+  padding-left: 2.5rem;
+}
+.cid-vA1jhQJxsl li {
+  position: relative;
+  margin-bottom: 1rem;
+}
+.cid-vA1jhQJxsl ul li::before {
+  position: absolute;
+  left: -1.6rem;
+  content: "\2022";
+  color: #2299aa;
+  font-weight: bold;
+  font-size: 2rem;
+  width: 1.6rem;
+}
+.cid-vA1jhQJxsl .list {
+  text-align: justify;
+}
 .cid-vdMPl4ssKC {
   padding-top: 2rem;
   padding-bottom: 0rem;
