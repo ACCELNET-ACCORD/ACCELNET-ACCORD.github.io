@@ -9762,6 +9762,44 @@ a {
 .cid-vA1eYdZ9y2 .list {
   text-align: justify;
 }
+.cid-vCFCORKziu {
+  padding-top: 2rem;
+  padding-bottom: 1rem;
+  background-color: #ffffff;
+}
+.cid-vCFCORKziu .mbr-fallback-image.disabled {
+  display: none;
+}
+.cid-vCFCORKziu .mbr-fallback-image {
+  display: block;
+  background-size: cover;
+  background-position: center center;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+}
+.cid-vCFCORKziu ul {
+  list-style: none;
+  margin: 0;
+  padding-left: 2.5rem;
+}
+.cid-vCFCORKziu li {
+  position: relative;
+  margin-bottom: 1rem;
+}
+.cid-vCFCORKziu ul li::before {
+  position: absolute;
+  left: -1.6rem;
+  content: "\2022";
+  color: #2299aa;
+  font-weight: bold;
+  font-size: 2rem;
+  width: 1.6rem;
+}
+.cid-vCFCORKziu .list {
+  text-align: justify;
+}
 .cid-vdMO11Xq0J {
   padding-top: 2rem;
   padding-bottom: 1rem;
